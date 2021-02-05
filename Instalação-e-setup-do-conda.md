@@ -1,0 +1,6 @@
+-  `wget https://repo.anaconda.com/archive/Anaconda3-2020.02-Linux-x86_64.sh`
+-  `bash Anaconda3-2020.02-Linux-x86_64.sh`
+-  Prossiga com instalação interativa, permita que rode `conda init` no startup
+-  Reinice a sessão, conforme orientado na instalação
+-  `conda create -n ocrd python=3.6.9 anaconda` para criar o env
+-  `conda activate ocrd` para ativar o env
